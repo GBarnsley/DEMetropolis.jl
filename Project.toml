@@ -30,7 +30,7 @@ PathfinderExt = "Pathfinder"
 [compat]
 AbstractMCMC = "5.8"
 AliasTables = "1.1"
-AdvancedHMC = "0.8"
+AdvancedHMC = "0.8, 0.9"
 Distributions = "0.25.87"
 FlexiChains = "0.1.6, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7"
 LinearAlgebra = "1.6"
